@@ -14,7 +14,7 @@ export const SITE = {
     burnboard: "0x1a2e177F86F9B45B3DeBD15012d7fAb1c1b4448A" as `0x${string}` | "",
     feeVault: "0x61A1b9d4eAAd18196ce74F6E0cc0a62C02A60B1E" as `0x${string}` | "",
     /** The $BURN token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x00408f8d17897c249c19b186285f1eca5c975450" as `0x${string}` | "",
   },
   /** Block Burnboard was deployed at. */
   deployBlock: 15731168,
