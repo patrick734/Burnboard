@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    burnboard: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    burnboard: "0x1a2e177F86F9B45B3DeBD15012d7fAb1c1b4448A" as `0x${string}` | "",
+    feeVault: "0x61A1b9d4eAAd18196ce74F6E0cc0a62C02A60B1E" as `0x${string}` | "",
     /** The $BURN token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Burnboard was deployed at. */
-  deployBlock: 0,
+  deployBlock: 15731168,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {

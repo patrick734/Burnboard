@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 15731168,
+  "owner": "0xB8374613F16CBB30449a70B253577a17afa5D70F",
+  "treasury": "0xB8374613F16CBB30449a70B253577a17afa5D70F",
+  "BurnFeeVault": "0x61A1b9d4eAAd18196ce74F6E0cc0a62C02A60B1E",
+  "Burnboard": "0x1a2e177F86F9B45B3DeBD15012d7fAb1c1b4448A",
+  "feeBps": 100,
+  "creatorShareBps": 5000
+}
